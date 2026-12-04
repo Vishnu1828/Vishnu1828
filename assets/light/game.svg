@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-labelledby="t d">
+<title id="t">Interactive rendering loop</title>
+<desc id="d">A small game scene in which a square character jumps over a moving obstacle and collects a gem while parallax layers scroll behind it. Beside it, a scene graph of stage, background, world, sprite, particles and HUD is traversed once per frame.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.u{font-size:10px;fill:#656d76}
+.x{font-size:11px;fill:#1f2328}
+.n{fill:#f6f8fa;stroke:#d0d7de}
+.e{fill:none;stroke:#d0d7de}
+.a{fill:#0969da}
+.b{fill:#d0d7de}
+</style>
+<defs><clipPath id="v"><rect x="24" y="44" width="512" height="172" rx="8"/></clipPath></defs>
+<rect x=".5" y=".5" width="839" height="239" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="30" class="m u" letter-spacing="1">FIG. 04 / RENDER LOOP</text>
+<rect x="24" y="44" width="512" height="172" rx="8" class="n"/>
+<g clip-path="url(#v)">
+<g class="b"><circle cx="60" cy="70" r="1.5"/><circle cx="150" cy="96" r="1"/><circle cx="236" cy="62" r="1.5"/><circle cx="330" cy="104" r="1"/><circle cx="420" cy="74" r="1.5"/><circle cx="500" cy="92" r="1"/><circle cx="572" cy="70" r="1.5"/><circle cx="662" cy="96" r="1"/><circle cx="748" cy="62" r="1.5"/><circle cx="842" cy="104" r="1"/><circle cx="932" cy="74" r="1.5"/><circle cx="1012" cy="92" r="1"/>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-512 0" dur="48s" repeatCount="indefinite"/></g>
+<g class="e"><path d="M40 180v-34h36v34M120 180v-52h28v52M210 180v-26h44v26M312 180v-44h30v44M400 180v-30h40v30M486 180v-48h26v48M552 180v-34h36v34M632 180v-52h28v52M722 180v-26h44v26M824 180v-44h30v44M912 180v-30h40v30M998 180v-48h26v48"/>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-512 0" dur="16s" repeatCount="indefinite"/></g>
+<path d="M24 180H536" stroke="#656d76" stroke-opacity=".6"/>
+<path d="M0 192H576" stroke="#d0d7de" stroke-width="2" stroke-dasharray="14 26"><animate attributeName="stroke-dashoffset" from="0" to="40" dur=".28s" repeatCount="indefinite"/></path>
+<g><rect x="550" y="160" width="14" height="20" rx="2" fill="#656d76"/>
+<path d="M557 114l7 8-7 8-7-8z" fill="none" stroke="#0969da" stroke-width="1.5"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.7" dur="4s" repeatCount="indefinite"/></path>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-580 0" dur="4s" repeatCount="indefinite"/></g>
+<text x="150" y="100" text-anchor="middle" class="m" font-size="10" font-weight="600" fill="#0969da" opacity="0">+1<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.7;.72;.86;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="104;104;88;88" keyTimes="0;.7;.86;1" dur="4s" repeatCount="indefinite"/></text>
+<g transform="translate(139 158)"><g>
+<rect width="22" height="22" rx="5" class="a"/><rect x="12" y="7" width="3" height="5" rx="1" fill="#ffffff"/><rect x="17" y="7" width="3" height="5" rx="1" fill="#ffffff"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -48;0 0;0 0" keyTimes="0;.6;.7;.8;1" calcMode="spline" keySplines="0 0 1 1;.2 .7 .4 1;.6 0 .8 .3;0 0 1 1" dur="4s" repeatCount="indefinite"/></g>
+<rect x="-10" y="16" width="4" height="4" rx="1" class="a"><animate attributeName="opacity" values=".6;0" dur=".5s" repeatCount="indefinite"/><animate attributeName="x" values="-6;-22" dur=".5s" repeatCount="indefinite"/></rect>
+<rect x="-10" y="10" width="3" height="3" rx="1" class="a"><animate attributeName="opacity" values=".4;0" dur=".5s" begin="-.25s" repeatCount="indefinite"/><animate attributeName="x" values="-6;-18" dur=".5s" begin="-.25s" repeatCount="indefinite"/></rect>
+</g>
+</g>
+<rect x="560" y="44" width="256" height="172" rx="8" class="n"/>
+<text x="576" y="66" class="m u" letter-spacing="1">SCENE GRAPH</text>
+<rect x="568" y="75" width="240" height="18" rx="4" class="a" opacity=".14"><animate attributeName="y" calcMode="discrete" values="75;95;115;135;155;175" dur="2.4s" repeatCount="indefinite"/></rect>
+<path class="e" d="M580 94V184M580 104h10M580 124h10M580 184h10M600 134V164M600 144h10M600 164h10"/>
+<text class="m x"><tspan x="576" y="88">Stage</tspan><tspan x="596" y="108">Background</tspan><tspan x="596" y="128">World</tspan><tspan x="616" y="148">Sprite</tspan><tspan x="616" y="168">Particles</tspan><tspan x="596" y="188">HUD</tspan></text>
+<text x="800" y="88" text-anchor="end" class="m u">update → render</text>
+<text x="800" y="208" text-anchor="end" class="m u">every frame</text>
+</svg>

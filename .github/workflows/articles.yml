@@ -1,0 +1,45 @@
+name: Latest articles
+
+# Does nothing until the repository variable ARTICLES_FEED_URL is set
+# (Settings > Secrets and variables > Actions > Variables).
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # daily at 01:30 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: articles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: ${{ vars.ARTICLES_FEED_URL != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update the Articles section of README.md
+        run: node scripts/update-articles.mjs
+        env:
+          ARTICLES_FEED_URL: ${{ vars.ARTICLES_FEED_URL }}
+          ARTICLES_LIMIT: "5"
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest articles" -- README.md
+          git push

@@ -1,21 +1,109 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is vishnu
-===============================================================================================================================
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg">
+  <img src="assets/dark/banner.svg" width="100%" alt="Vishnu Ravichandran, Full-Stack Software Engineer in Chennai, India. Strong fundamentals. Simple designs. Reliable software.">
+</picture>
 
-Software Engineer
------------------
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/typing.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/typing.svg">
+  <img src="assets/dark/typing.svg" width="100%" alt="Typing animation rotating between roles: full-stack software engineer, frontend engineer with React and Next.js, backend engineer with Node.js and NestJS, mobile and IoT engineer with React Native and BLE, 2D game developer with PixiJS, GSAP and Spine.">
+</picture>
 
-I build clean, scalable, and reliable software focused on solving real-world problems, driven by strong fundamentals and simplicity.
+I'm a full-stack software engineer based in Chennai, India. I work across the whole path a feature takes: React and Next.js interfaces, NestJS services, React Native apps that talk to hardware over Bluetooth Low Energy, and interactive 2D games built with PixiJS.
 
-Always curious and passionate about learning new things and continuously improving my craft.
+I care about strong fundamentals, modular architecture and software that stays simple to run.
 
-* 🌍  I'm based in Chennai
-* ✉️  You can contact me at [vishnuravichandran78@gmail.com](mailto:vishnuravichandran78@gmail.com)
-* 🧠  I'm currently learning Nest.js
+## How the work connects
 
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.apple.com/xcode/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" alt="XCode" title="XCode" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" alt="Sass" title="Sass" width="36" height="36" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" alt="Redux" title="Redux" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" alt="Material UI" title="Material UI" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" alt="NestJS" title="NestJS" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/render-colored.svg" alt="Render" title="Render" width="36" height="36" /></a><a href="https://resend.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/resend-colored-dark.svg" alt="Resend" title="Resend" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/network.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/network.svg">
+  <img src="assets/dark/network.svg" width="100%" alt="Network diagram: game development, frontend and mobile IoT all connect to a central backend, which connects to authentication and infrastructure. Pulses travel along each connection.">
+</picture>
 
-### Socials
+### Backend: following a request
 
-<p align="left"> <a href="https://www.github.com/Vishnu1828" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/vishnu-r-570b6418b" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+A request passes through the API to the cache first, and only reaches the database on a miss.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/backend.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/backend.svg">
+  <img src="assets/dark/backend.svg" width="100%" alt="Animated request path. The first request goes from the Next.js frontend to the NestJS API, misses the Redis cache, is answered by PostgreSQL and stored in the cache. The second request is served straight from Redis.">
+</picture>
+
+### Mobile and IoT: talking to hardware
+
+The mobile app is the GATT client. It writes commands to characteristics on each device and subscribes to notifications for state coming back.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/ble.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/ble.svg">
+  <img src="assets/dark/ble.svg" width="100%" alt="Animated Bluetooth Low Energy illustration. A React Native mobile app sends write packets to three physical devices and receives notify packets back from them.">
+</picture>
+
+### Games: the render loop
+
+Every frame walks the scene graph, updates what changed and draws it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/game.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/game.svg">
+  <img src="assets/dark/game.svg" width="100%" alt="Small game scene: a square character jumps over an obstacle and collects a gem while the background scrolls. Next to it, a scene graph with stage, background, world, sprite, particles and HUD is traversed every frame.">
+</picture>
+
+## Toolkit
+
+| Area | Tools |
+| :-- | :-- |
+| Frontend | React, Next.js, TypeScript |
+| Backend | Node.js, NestJS, modular application architecture, real-time communication |
+| Mobile and IoT | React Native, Bluetooth Low Energy, GATT |
+| Games and interactive | PixiJS, GSAP, Spine |
+| Data | PostgreSQL, MongoDB, Prisma, Redis |
+| Identity and access | Keycloak, OAuth 2.0, OIDC, PKCE, RBAC |
+| Infrastructure | Docker, Nginx, Cloudflare Workers, R2 and Pages |
+| Media pipeline <sub>proof of concept</sub> | FFmpeg, HLS, BullMQ |
+
+## Selected projects
+
+| Project | What it is | Stage |
+| :-- | :-- | :-- |
+| Cognitive gaming platform | A platform for cognitive games. | Production |
+| Interactive 2D gaming applications | 2D games rendered with PixiJS and animated with GSAP and Spine. | Production |
+| Offline enterprise device control application | An enterprise application for controlling devices without relying on a network connection. | Production |
+| IoT mobile application | A React Native app that communicates with physical devices over Bluetooth Low Energy and GATT. | Production |
+| HRMS SaaS platform | A software-as-a-service platform for human resource management. | Production |
+| Video streaming | Video processing and HLS delivery with FFmpeg and BullMQ job queues. | Proof of concept |
+
+Source code and internal details for these projects are private.
+
+## Articles
+
+<!-- ARTICLES:START -->
+No published articles yet. This list updates automatically once a feed is connected.
+<!-- ARTICLES:END -->
+
+## Currently exploring
+
+- Video streaming pipelines: FFmpeg processing, HLS packaging and BullMQ job orchestration, continuing from the proof of concept above.
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vishnu1828/Vishnu1828/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vishnu1828/Vishnu1828/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/Vishnu1828/Vishnu1828/output/snake-dark.svg" width="100%" alt="Animation of a snake moving across the GitHub contribution graph of Vishnu1828.">
+</picture>
+
+## Contact
+
+- Email: [vishnuravichandran78@gmail.com](mailto:vishnuravichandran78@gmail.com)
+- LinkedIn: [linkedin.com/in/vishnu-r-570b6418b](https://www.linkedin.com/in/vishnu-r-570b6418b)
+- GitHub: [github.com/Vishnu1828](https://github.com/Vishnu1828)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg">
+  <img src="assets/dark/footer.svg" width="100%" alt="Vishnu Ravichandran, Chennai, India">
+</picture>

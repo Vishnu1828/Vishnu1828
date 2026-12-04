@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" role="img" aria-labelledby="t d">
+<title id="t">Backend request path</title>
+<desc id="d">Animated diagram of two requests. The first travels from the frontend to the API, misses the Redis cache, is answered by PostgreSQL, is written to the cache and returns to the frontend. The second request is answered directly from the cache.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{font-size:14px;font-weight:600;fill:#1f2328}
+.u{font-size:10px;fill:#656d76}
+.n{fill:#f6f8fa;stroke:#d0d7de}
+.e{fill:none;stroke:#d0d7de;stroke-width:1.25}
+.a{fill:#0969da}
+.h{fill:#0969da;opacity:.2}
+.f{fill:none;stroke-width:1.5;stroke-opacity:0}
+.g{font-size:10px;font-weight:600;opacity:0}
+</style>
+<rect x=".5" y=".5" width="839" height="335" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="30" class="m u" letter-spacing="1">FIG. 02 / REQUEST PATH</text>
+<g transform="translate(0 26)">
+<path class="e" d="M200 140H330M200 160H330M510 130C575 130 575 70 640 70M510 170C575 170 575 230 640 230M321 136l5 4-5 4M209 156l-5 4 5 4"/>
+<text x="265" y="131" text-anchor="middle" class="m u">request</text>
+<text x="265" y="177" text-anchor="middle" class="m u">response</text>
+<text x="566" y="92" text-anchor="end" class="m u">get · set</text>
+<text x="566" y="216" text-anchor="end" class="m u">query</text>
+<g><circle r="7" class="h"/><circle r="3" class="a"/>
+<animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.5714;1" path="M200 140H420V130H510C575 130 575 70 640 70C575 70 575 130 510 130H420V170H510C575 170 575 230 640 230C575 230 575 170 510 170H420V130H510C575 130 575 70 640 70C575 70 575 130 510 130H420V160H200"/>
+<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.5714" dur="14s" repeatCount="indefinite"/></g>
+<g opacity="0"><circle r="7" class="h"/><circle r="3" class="a"/>
+<animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.6429;.9171;1" path="M200 140H420V130H510C575 130 575 70 640 70C575 70 575 130 510 130H420V160H200"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.6429;.9171" dur="14s" repeatCount="indefinite"/></g>
+<g transform="translate(40 120)"><rect class="n" width="160" height="60" rx="8"/><circle class="a" cx="18" cy="23" r="3"/><text x="30" y="28" class="s t">Frontend</text><text x="18" y="45" class="m u">Next.js · React</text></g>
+<g transform="translate(330 105)"><rect width="180" height="90" rx="8" fill="#f6f8fa" stroke="#0969da"/><circle class="a" cx="18" cy="29" r="3"/><text x="30" y="34" class="s t">API</text><text x="18" y="54" class="m u">NestJS · Node.js</text><text x="18" y="70" class="m u">guards · validation</text></g>
+<g transform="translate(640 40)"><rect class="n" width="160" height="60" rx="8"/><circle class="a" cx="18" cy="23" r="3"/><text x="30" y="28" class="s t">Cache</text><text x="18" y="45" class="m u">Redis</text>
+<rect class="f" width="160" height="60" rx="8" stroke="#656d76"><animate attributeName="stroke-opacity" values="0;0;1;0;0" keyTimes="0;.125;.134;.2;1" dur="14s" repeatCount="indefinite"/></rect>
+<rect class="f" width="160" height="60" rx="8" stroke="#0969da"><animate attributeName="stroke-opacity" values="0;0;1;0;0" keyTimes="0;.422;.431;.5;1" dur="14s" repeatCount="indefinite"/></rect>
+<rect class="f" width="160" height="60" rx="8" stroke="#1a7f37"><animate attributeName="stroke-opacity" values="0;0;1;0;0" keyTimes="0;.768;.777;.85;1" dur="14s" repeatCount="indefinite"/></rect>
+<text x="160" y="-8" text-anchor="end" class="m g" fill="#656d76">MISS<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.134;.26" dur="14s" repeatCount="indefinite"/></text>
+<text x="160" y="-8" text-anchor="end" class="m g" fill="#0969da">SET<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.431;.56" dur="14s" repeatCount="indefinite"/></text>
+<text x="160" y="-8" text-anchor="end" class="m g" fill="#1a7f37">HIT<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.777;.91" dur="14s" repeatCount="indefinite"/></text></g>
+<g transform="translate(640 200)"><rect class="n" width="160" height="60" rx="8"/><circle class="a" cx="18" cy="23" r="3"/><text x="30" y="28" class="s t">Database</text><text x="18" y="45" class="m u">PostgreSQL · Prisma</text>
+<rect class="f" width="160" height="60" rx="8" stroke="#0969da"><animate attributeName="stroke-opacity" values="0;0;1;0;0" keyTimes="0;.274;.283;.35;1" dur="14s" repeatCount="indefinite"/></rect></g>
+<text x="420" y="290" text-anchor="middle" class="m u">request 1: cache miss → PostgreSQL → cache set<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.6" dur="14s" repeatCount="indefinite"/></text>
+<text x="420" y="290" text-anchor="middle" class="m u" opacity="0">request 2: cache hit → served from Redis<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.6429;.96" dur="14s" repeatCount="indefinite"/></text>
+</g>
+</svg>
